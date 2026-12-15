@@ -71,3 +71,4 @@ They live with the multis patch rather than globally. Editing a pattern saves in
 Heavyocity Scoring Guitars 2 is a product of Heavyocity Media. Windows, VST3, and AAX are trademarks of their respective owners. Sample content and factory presets are licensed for use in music production and may not be redistributed.
 
 <!-- m:0f28b9dc2c -->
+
